@@ -1,0 +1,18 @@
+html { scroll-behavior:smooth; }
+body { background:#fdf4ff; color:#2e1065; }
+.menu { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; justify-content:space-between; padding:14px 24px; background:#2e1065; color:#fff; }
+.menu a { color:#fff; text-decoration:none; margin-left:18px; }
+.banner { background:linear-gradient(135deg, rgba(124,58,237,.85), rgba(219,39,119,.75)), url('img/banner.jpg') center/cover; color:#fff; text-align:center; padding:110px 16px; }
+.banner h1 { font-size:42px; font-weight:bold; }
+.tombol { display:inline-block; background:#fde047; color:#2e1065; padding:12px 28px; border-radius:30px; font-weight:bold; text-decoration:none; }
+.kartu { background:#fff; border-radius:16px; padding:20px; box-shadow:0 4px 16px rgba(46,16,101,.1); }
+.layanan { text-align:center; transition:.2s; }
+.layanan:hover { transform:translateY(-6px); }
+.layanan img { width:100%; height:160px; object-fit:cover; border-radius:12px; }
+.alur { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin:12px 0 20px; text-align:center; }
+.alur div { background:#ede9fe; border-radius:14px; padding:22px; font-size:18px; }
+.promo { background:#fde047; border-radius:14px; padding:18px; margin-bottom:20px; text-align:center; font-weight:bold; }
+.ringkasan { display:flex; flex-wrap:wrap; justify-content:space-around; gap:12px; background:#7c3aed; color:#fff; border-radius:16px; padding:18px; margin-bottom:24px; text-align:center; }
+.ringkasan b { display:block; font-size:22px; }
+.btn-primary { background:#7c3aed; border-color:#7c3aed; }
+footer { text-align:center; padding:20px; background:#2e1065; color:#fff; }
