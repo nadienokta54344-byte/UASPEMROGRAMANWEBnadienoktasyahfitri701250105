@@ -117,6 +117,6 @@ $layananList = ['Cuci Kering' => [5000, 'cuci-kering'], 'Cuci Setrika' => [7000,
         <details><summary>Bagaimana menghitung biayanya?</summary>Harga per kg dikali berat, lalu dikurangi diskon.</details>
     </div>
 </main>
-<footer>Buka setiap hari 08.00 - 20.00 | WhatsApp 08xx-xxxx-xxxx</footer>
+<footer>Buka setiap hari 08.00 - 20.00 | WhatsApp 0853-1386-4414</footer>
 </body>
 </html>
